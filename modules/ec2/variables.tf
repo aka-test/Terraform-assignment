@@ -1,5 +1,5 @@
 variable "instances" {
-  description = "Map of 5 EC2 instance configurations keyed by logical instance name."
+  description = "5 EC2 instance configurations."
   type = map(object({
     ami_id           = string
     instance_type    = string

@@ -51,8 +51,8 @@ module "ec2" {
       volume_type   = "gp3"
       volume_size   = 40
       key_name      = "web-app-key"
-      environment   = "prod"
-      owner         = "web-team"
+      environment   = "demo"
+      owner         = "team-aka"
     }
     "worker-queue-01" = {
       ami_id        = data.aws_ami.al2023.id

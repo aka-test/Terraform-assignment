@@ -3,3 +3,5 @@ modules/ec2/
 ├── variables.tf
 ├── outputs.tf
 └── NOTES.md
+
+Assumtion that ,we have created all the Ami images, list 
